@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10131a"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css"><title>MATRIBOX PAD</title></head>
+<body><header><div class="brand"><span class="dot"></span><div><b>MATRIBOX PAD</b><small>II PRO · iPad editor preview</small></div></div><div id="device" class="device">USB 연결 기능 준비 중</div></header>
+<main><aside><div class="sidehead"><span>PRESET</span><button id="newPreset">＋ 새 프리셋</button></div><input id="presetName" value="My Preset" aria-label="프리셋 이름"><div class="sideactions"><button id="export">내보내기</button><button id="importBtn">가져오기</button><input id="importFile" type="file" accept=".json,application/json" hidden></div>
+<div class="notice">현재 버전은 오프라인 편집 미리보기입니다. 장치로 전송하거나 실제 기기에서 읽어오는 기능은 아직 연결되지 않았습니다.</div>
+<div class="sidefoot"><span id="count">0개 이펙터</span><span>LOCAL</span></div></aside>
+<section class="workspace"><div class="topline"><div><span class="eyebrow">SIGNAL CHAIN</span><h1>이펙터 체인</h1></div><button class="primary" id="addEffect">＋ 이펙터 추가</button></div>
+<div id="chain" class="chain"></div><div id="empty" class="empty">아직 체인이 비어 있어요.<br>‘이펙터 추가’를 눌러 시작하세요.</div>
+<div class="bottom"><span>원본 설치 파일의 이펙터 카탈로그를 사용합니다.</span><span id="saveState">변경 사항은 이 브라우저에 자동 저장됩니다.</span></div></section></main>
+<dialog id="picker"><div class="dialoghead"><div><span class="eyebrow">EFFECT LIBRARY</span><h2>이펙터 선택</h2></div><button id="closePicker" class="x">✕</button></div><input id="search" placeholder="이펙터 검색…"><div id="categories" class="categories"></div><div id="effects" class="effects"></div></dialog>
+<script src="app.js"></script></body></html>
